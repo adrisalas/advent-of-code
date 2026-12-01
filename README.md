@@ -8,13 +8,9 @@ problem-solving skills, covering a variety of programming languages.
 
 | Year                                                                                          | Language | Stars |
 | --------------------------------------------------------------------------------------------- | :------- | ----- |
+| [2026](https://github.com/adrisalas/advent-of-code/tree/main/golang/2024)                     | Go       | 2 ⭐  |
+| [2025](https://github.com/adrisalas/advent-of-code/tree/main/golang/2024)                     | Go       | 0 ⭐  |
 | [2024](https://github.com/adrisalas/advent-of-code/tree/main/golang/2024)                     | Go       | 22 ⭐ |
 | [2023](https://github.com/adrisalas/advent-of-code/tree/main/kotlin/src/main/kotlin/year2023) | Kotlin   | 50 ⭐ |
 | 2022                                                                                          |          | 0 ⭐  |
 | [2021](https://github.com/adrisalas/advent-of-code/tree/main/kotlin/src/main/kotlin/year2021) | Kotlin   | 18 ⭐ |
-| 2020                                                                                          |          | 0 ⭐  |
-| 2019                                                                                          |          | 0 ⭐  |
-| 2018                                                                                          |          | 0 ⭐  |
-| 2017                                                                                          |          | 0 ⭐  |
-| 2016                                                                                          |          | 0 ⭐  |
-| 2015                                                                                          |          | 0 ⭐  |
