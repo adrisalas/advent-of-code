@@ -7,11 +7,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/adrisalas/advent-of-code/golang/2024/utils"
+	"github.com/adrisalas/advent-of-code/golang/utils"
 )
 
 func main() {
-	lines := utils.ReadFileToString("day05")
+	lines := utils.ReadFileToString(2024, "day05.txt")
 
 	start := time.Now()
 	fmt.Printf("Part1: %d\n", part1(lines))

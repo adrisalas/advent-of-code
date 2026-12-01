@@ -5,11 +5,11 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/adrisalas/advent-of-code/golang/2024/utils"
+	"github.com/adrisalas/advent-of-code/golang/utils"
 )
 
 func main() {
-	unparsed := utils.ReadFileToStringSlice("day10")
+	unparsed := utils.ReadFileToStringSlice(2024, "day10.txt")
 
 	var lines [][]int
 

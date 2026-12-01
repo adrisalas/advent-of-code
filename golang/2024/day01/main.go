@@ -5,11 +5,11 @@ import (
 	"sort"
 	"time"
 
-	"github.com/adrisalas/advent-of-code/golang/2024/utils"
+	"github.com/adrisalas/advent-of-code/golang/utils"
 )
 
 func main() {
-	lines := utils.ReadFileToIntMatrix("day01")
+	lines := utils.ReadFileToIntMatrix(2024, "day01.txt")
 
 	start := time.Now()
 	fmt.Printf("Part1: %d\n", part1(lines))

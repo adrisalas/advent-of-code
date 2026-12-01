@@ -4,11 +4,11 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/adrisalas/advent-of-code/golang/2024/utils"
+	"github.com/adrisalas/advent-of-code/golang/utils"
 )
 
 func main() {
-	lines := utils.ReadFileToStringSlice("day12")
+	lines := utils.ReadFileToStringSlice(2024, "day12.txt")
 
 	start := time.Now()
 	fmt.Printf("Part1: %d\n", part1(lines))

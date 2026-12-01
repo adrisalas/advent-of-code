@@ -5,11 +5,11 @@ import (
 	"regexp"
 	"strconv"
 
-	"github.com/adrisalas/advent-of-code/golang/2023/utils"
+	"github.com/adrisalas/advent-of-code/golang/utils"
 )
 
 func main() {
-	lines := utils.ReadFileToStringSlice("day01")
+	lines := utils.ReadFileToStringSlice(2023, "day01.txt")
 
 	fmt.Println(part1(lines))
 	fmt.Println(part2(lines))
