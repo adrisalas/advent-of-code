@@ -1,7 +1,3 @@
 .idea
-kotlin/.gradle
-kotlin/.idea
-kotlin/build
-kotlin/src/**/*.txt
-golang/**/*.txt
+20*/inputs/*.txt
 .DS_Store
